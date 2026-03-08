@@ -7,10 +7,6 @@ A basic command‑line calculator written in Java that performs addition, subtra
 - Handles division by zero gracefully
 - Option to quit with 'q'
 
-## Prerequisites
-- Java JDK 8 or later
-- Git (to clone the repository)
-
 ## How to Run
 1. Clone the repository:
    ```bash
